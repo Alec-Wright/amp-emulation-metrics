@@ -1,0 +1,380 @@
+Folder Name,Effect Class,Effect Type,Device,Model,Analog/Digital/SPICE,clip_id,num_conds,Model Architecture,Loss Function Type,Unnamed: 10,Signal Type,paper_id
+STN-devMS20,Nonlinear Distortion,Lowpass Filter,MS-20,tanh3x4,Analog,1,2,RNN,Time,,Guitar,STN
+STN-devMS20,Nonlinear Distortion,Lowpass Filter,MS-20,tanh3x4,Analog,2,2,RNN,Time,,Probe,STN
+STN-devMS20,Nonlinear Distortion,Lowpass Filter,MS-20,relu2x32,Analog,2,2,RNN,Time,,Probe,STN
+STN-devMS20,Nonlinear Distortion,Lowpass Filter,MS-20,relu2x32,Analog,1,2,RNN,Time,,Guitar,STN
+STN-devDiodeClipper,Nonlinear Distortion,Distortion,Diode Clipper,relu2x128,Analog,2,2,RNN,Time,,Probe,STN
+STN-devDiodeClipper,Nonlinear Distortion,Distortion,Diode Clipper,relu2x128,Analog,1,2,RNN,Time,,Guitar,STN
+STN-devDiodeClipper,Nonlinear Distortion,Distortion,Diode Clipper,tanh2x8,Analog,1,2,RNN,Time,,Guitar,STN
+STN-devDiodeClipper,Nonlinear Distortion,Distortion,Diode Clipper,tanh2x8,Analog,2,2,RNN,Time,,Probe,STN
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,1,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,3,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,1,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,3,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,5,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,4,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,4,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,5,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,6,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,6,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,5,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,5,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,4,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,4,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,1,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,1,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,3,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,3,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,2,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,MLP,Analog,2,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,1,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,3,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,2,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,6,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,5,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN32,Analog,4,5,RNN,Time,,Guitar,RealTimeDeepLearning
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,2,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,3,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,2,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,3,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,2,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,3,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,2,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,3,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,3,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,2,5,Conv,Adversarial,,Guitar,GANAMP
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,1,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,3,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,1,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,3,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,5,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,4,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,4,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,5,5,Conv,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,6,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,6,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,5,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,5,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,4,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,4,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,1,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,1,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,3,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,3,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,2,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,MLP,Analog,2,5,MLP,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,1,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,3,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,2,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,6,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,5,5,RNN,Time,,Guitar,RealTimeDeepLearning
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN32,Analog,4,5,RNN,Time,,Guitar,RealTimeDeepLearning
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,2,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,1,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,1,5,DDSP,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,2,5,DDSP,Time,,Guitar,GBoxLim
+GBoxLim-devB0M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,Guitar,GBoxLim
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,lss,Analog,3,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,fir,Analog,4,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,fir,Analog,5,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,lss,Analog,2,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,lss,Analog,1,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,lss,Analog,5,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,fir,Analog,2,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,fir,Analog,3,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,lss,Analog,4,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,fir,Analog,1,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,svf,Analog,1,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,svf,Analog,3,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,tdf2,Analog,4,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,tdf2,Analog,5,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,svf,Analog,2,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,tdf2,Analog,1,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,svf,Analog,5,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,tdf2,Analog,2,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,tdf2,Analog,3,4,DDSP,Time,,Guitar,DiffIIR
+DiffIIR-devDS1,Nonlinear Distortion,Distortion,DS-1,svf,Analog,4,4,DDSP,Time,,Guitar,DiffIIR
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox
+STN-dev2ndOrderDiodeClipper,Nonlinear Distortion,Distortion,Second Order Diode Clipper,tanh3x4,Analog,1,2,RNN,Time,,,STN
+STN-dev2ndOrderDiodeClipper,Nonlinear Distortion,Distortion,Second Order Diode Clipper,tanh3x4,Analog,2,2,RNN,Time,,,STN
+STN-dev2ndOrderDiodeClipper,Nonlinear Distortion,Distortion,Second Order Diode Clipper,relu2x128,Analog,2,2,RNN,Time,,,STN
+STN-dev2ndOrderDiodeClipper,Nonlinear Distortion,Distortion,Second Order Diode Clipper,relu2x128,Analog,1,2,RNN,Time,,,STN
+GANAMP-devHeavy,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit18,Digital,1,1,Conv,Adversarial,,,GANAMP
+GANAMP-devHeavy,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit18,Digital,3,1,Conv,Adversarial,,,GANAMP
+GANAMP-devHeavy,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit18,Digital,2,1,Conv,Adversarial,,,GANAMP
+GANAMP-devHeavy,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit18,Digital,5,1,Conv,Adversarial,,,GANAMP
+GANAMP-devHeavy,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit18,Digital,4,1,Conv,Adversarial,,,GANAMP
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,1,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T10G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,,GBoxLim
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF0,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,4,4,RNN,Time,,,RealTimeBBox
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,1,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,,GBoxLim
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec12,Digital,4,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel14,Digital,4,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel14,Digital,5,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec12,Digital,5,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec12,Digital,2,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel14,Digital,2,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel14,Digital,3,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec12,Digital,3,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec12,Digital,1,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel14,Digital,1,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec13,Digital,4,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec13,Digital,5,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec13,Digital,1,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec13,Digital,2,3,Conv,Adversarial,,,GANAMP
+GANAMP-devLightDist,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec13,Digital,3,3,Conv,Adversarial,,,GANAMP
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,5,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,6,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,4,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,6,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,4,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,5,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,3,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,1,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,3,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,,GBoxLim
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT0,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,4,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,6,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,5,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,3,5,RNN,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,5,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,6,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,4,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,6,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,4,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,5,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,3,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,1,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,2,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS1,Analog,3,5,DDSP,Time,,,GBoxLim
+GBoxLim-devB1M3T7G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,,GBoxLim
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,8,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,2,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,3,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,8,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,1,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,8,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,4,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,5,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,8,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,7,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,6,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,4,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,5,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,7,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,6,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,2,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,3,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,8,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,1,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,4,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,5,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,7,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,6,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,2,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,3,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,1,7,Filter + Waveshaper,No Loss,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMGeneral,Analog,8,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,4,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,7,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,1,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,2,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,3,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,6,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,5,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,7,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,4,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,2,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,8,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,1,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,3,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,5,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,6,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,2,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,7,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,1,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,4,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,5,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,6,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,3,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMRock,Analog,1,7,RNN,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,4,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,2,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,7,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,6,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,3,7,Conv,Time,,,WillCassidy
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,5,7,Conv,Time,,,WillCassidy
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF10,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM96,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devHT1ISF5,Nonlinear Distortion,Amplifier,HT-1,GRU32,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,4,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,1,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,3,4,Conv,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,4,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,3,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,2,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,1,4,RNN,Time,,,RealTimeBBox
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM64,Analog,4,4,RNN,Time,,,RealTimeBBox

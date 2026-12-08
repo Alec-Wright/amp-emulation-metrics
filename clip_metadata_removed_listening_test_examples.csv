@@ -1,0 +1,50 @@
+Folder Name,Effect Class,Effect Type,Device,Model,Analog/Digital/SPICE,clip_id,num_conds,Model Architecture,Loss Function Type,Unnamed: 10,Signal Type,paper_id,demo_filename
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet3,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devMesa550/WaveNet3-2.wav
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,WaveNet1,Analog,2,5,Conv,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devMesa550/WaveNet1-2.wav
+RealTimeDeepLearning-devMesa550,Nonlinear Distortion,Amplifier,Mesa550,RNN96,Analog,2,5,RNN,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devMesa550/RNN96-2.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec4,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritspec4-4.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritmel7-4.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritmel7-5.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritspec3,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritspec3-1.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel7,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritmel7-1.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MelGanCrit0-5.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MelGanCrit0-4.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MelGanCrit0,Digital,1,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MelGanCrit0-1.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,4,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritmel8-4.wav
+GANAMP-devClean,Nonlinear Distortion,Amplifier,Amplifier,MultiSpecCritmel8,Digital,5,5,Conv,Adversarial,,Guitar,GANAMP,GANAMP-devClean/MultiSpecCritmel8-5.wav
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet1,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devHT5/WaveNet1-6.wav
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,WaveNet3,Analog,6,5,Conv,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devHT5/WaveNet3-6.wav
+RealTimeDeepLearning-devHT5,Nonlinear Distortion,Amplifier,HT-5,RNN96,Analog,6,5,RNN,Time,,Guitar,RealTimeDeepLearning,RealTimeDeepLearning-devHT5/RNN96-6.wav
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT5/WaveNet-2.wav
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,2,4,RNN,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT5/LSTM48-2.wav
+RealTimeBBox-devFuzzT5,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,2,4,RNN,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT5/LSTM32-2.wav
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim,GBoxLim-devB3M7T1G5/RNN3-2.wav
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim,GBoxLim-devB3M7T1G5/RNN1-2.wav
+GBoxLim-devB3M7T1G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim,GBoxLim-devB3M7T1G5/TS3-2.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,4,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN21-4.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN21,Analog,6,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN21-6.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,4,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN3-4.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,6,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN1-6.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,4,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN1-4.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,6,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN3-6.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,1,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN1-1.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,3,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN3-3.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,2,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN3-2.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,2,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN1-2.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN3,Analog,1,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN3-1.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,RNN1,Analog,3,5,RNN,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/RNN1-3.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,3,5,DDSP,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/TS3-3.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,2,5,DDSP,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/TS3-2.wav
+GBoxLim-devB10M0T0G5,Nonlinear Distortion,Amplifier,Marshall JVM410H,TS3,Analog,1,5,DDSP,Time,,,GBoxLim,GBoxLim-devB10M0T0G5/TS3-1.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,8,7,Conv,Time,,,WillCassidy,WillCassidy-devPeavey6505/WaveNetGeneral-8.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,4,7,RNN,Time,,,WillCassidy,WillCassidy-devPeavey6505/LSTMMetal-4.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,5,7,RNN,Time,,,WillCassidy,WillCassidy-devPeavey6505/LSTMMetal-5.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,Anc,Analog,8,7,Filter + Waveshaper,No Loss,,,WillCassidy,WillCassidy-devPeavey6505/Anc-8.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetRock,Analog,4,7,Conv,Time,,,WillCassidy,WillCassidy-devPeavey6505/WaveNetRock-4.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,LSTMMetal,Analog,8,7,RNN,Time,,,WillCassidy,WillCassidy-devPeavey6505/LSTMMetal-8.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,4,7,Conv,Time,,,WillCassidy,WillCassidy-devPeavey6505/WaveNetMetal-4.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetMetal,Analog,5,7,Conv,Time,,,WillCassidy,WillCassidy-devPeavey6505/WaveNetMetal-5.wav
+WillCassidy-devPeavey6505,Nonlinear Distortion,Amplifier,Peavey6505,WaveNetGeneral,Analog,5,7,Conv,Time,,,WillCassidy,WillCassidy-devPeavey6505/WaveNetGeneral-5.wav
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,WaveNet,Analog,2,4,Conv,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT10/WaveNet-2.wav
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM48,Analog,2,4,RNN,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT10/LSTM48-2.wav
+RealTimeBBox-devFuzzT10,Nonlinear Distortion,Fuzz,Big Muff Pi,LSTM32,Analog,2,4,RNN,Time,,,RealTimeBBox,RealTimeBBox-devFuzzT10/LSTM32-2.wav
