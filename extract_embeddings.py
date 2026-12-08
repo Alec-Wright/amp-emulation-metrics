@@ -8,6 +8,9 @@ from utils import misc
 from tqdm import tqdm
 import argparse
 from os.path import join, isdir
+from functools import partial
+
+
 
 parser = argparse.ArgumentParser(
     description='Extract audio quality metrics for all clips in AudioExamples.'
@@ -29,7 +32,7 @@ if __name__ == '__main__':
     extract_emb = True
 
     #for emb_name in ['vggish', 'pann', 'clap', 'encodec']:
-    for emb_name in ['encodec']:
+    for emb_name in ['clap']:
         match emb_name:
             case 'vggish':
                 embedder = frechet_audio_distance.FrechetAudioDistance(verbose=False)

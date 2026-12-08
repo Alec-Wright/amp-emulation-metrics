@@ -5,7 +5,7 @@
 import sys
 currentpath=sys.path[0]
 sys.path.append(currentpath+'/psyacloss/PythonPsychoacoustics')
-from psyacloss.PythonPsychoacoustics.psyacmodel_torch import *
+from utils.psyacloss.PythonPsychoacoustics.psyacmodel_torch import *
 
 import torch
 

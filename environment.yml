@@ -8,7 +8,10 @@ dependencies:
   - librosa
   - tqdm
   - pip
+  - torch
   - pip:
     - frechet_audio_distance==0.3.1
     - auraloss
     - pyloudnorm
+    - mir_eval
+    - kymatio
