@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+FullCorpus/
+*.pdf
+*.zip
+audiolabs-trackswitch.js-*/
+docs_old*/
+demo_page_assets/
+output.png
