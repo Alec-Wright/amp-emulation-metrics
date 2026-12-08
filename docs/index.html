@@ -5,10 +5,26 @@
   <title>Guitar Amp Emulation Demo</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+  <!-- TrackSwitch styles -->
+  <link rel="stylesheet" href="./vendor/trackswitch/trackswitch.min.css" />
+
+  <!-- Main page styles and TrackSwitch overrides -->
   <link rel="stylesheet" href="./style.css" />
+
 
   <!-- Plotly for the interactive figure -->
   <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+
+  <!--
+    jQuery is required by TrackSwitch.js and must be loaded before it.
+
+    TrackSwitch.js is an older jQuery plugin, so jQuery 1.12.4 is used here
+    for compatibility rather than jQuery 3.x.
+  -->
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+
+  <!-- TrackSwitch.js -->
+  <script src="./vendor/trackswitch/trackswitch.min.js"></script>
 </head>
 
 <body>
@@ -21,48 +37,43 @@
     </p>
   </header>
 
-  <main class="layout">
-    <section class="plot-panel">
-      <div id="plot"></div>
+<main class="layout">
+  <section class="plot-panel">
+    <div id="plot"></div>
 
-      <p class="caption">
-        Points show selected demo examples plotted by log<sub>10</sub> MFCC
-        L1 distance and predicted MUSHRA-style similarity score. The solid
-        curve shows the fitted piecewise-linear mapping.
-      </p>
-    </section>
+    <p class="caption">
+      Points show selected demo examples plotted by log<sub>10</sub> MFCC
+      L1 distance and predicted MUSHRA-style similarity score. The solid
+      curve shows the fitted piecewise-linear mapping.
+    </p>
+  </section>
 
-    <aside class="audio-panel">
-      <h2 id="example-title">Select an example</h2>
+  <aside class="audio-panel">
+    <h2 id="example-title">Select an example</h2>
 
-      <div id="metadata" class="metadata">
-        Click a point in the plot to load an example.
-      </div>
+    <div id="metadata" class="metadata">
+      Click a point in the plot to load an example.
+    </div>
 
-      <div class="audio-block">
-        <h3>Reference</h3>
-        <audio id="reference-audio" controls preload="none"></audio>
-        <button id="play-reference">Play reference from start</button>
-      </div>
+    <p class="note">
+      This page is a paper demo, not a controlled listening test. For the
+      best experience, use headphones and set a comfortable playback level.
+    </p>
+  </aside>
 
-      <div class="audio-block">
-        <h3>Emulation</h3>
-        <audio id="emulation-audio" controls preload="none"></audio>
-        <button id="play-emulation">Play emulation from start</button>
-      </div>
+  <section class="trackswitch-panel">
+    <h2>Audio comparison</h2>
 
-      <label class="loop-toggle">
-        <input type="checkbox" id="loop-toggle" />
-        Loop both audio players
-      </label>
+    <div id="trackswitch-player"></div>
 
-      <p class="note">
-        This page is a paper demo, not a controlled listening test. For the
-        best experience, use headphones and set a comfortable playback level.
-      </p>
-    </aside>
-  </main>
+    <p class="note">
+      Use the TrackSwitch controls to switch between the reference and
+      emulation for the currently selected point.
+    </p>
+  </section>
+</main>
 
+  <!-- Main demo script -->
   <script type="module" src="./app.js"></script>
 </body>
 </html>

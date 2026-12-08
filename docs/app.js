@@ -12,10 +12,24 @@ function predictedMushraFromLogMfcc(x) {
 }
 
 function fmt(value, digits = 2) {
-  if (value === null || value === undefined || Number.isNaN(value)) {
+  if (value === null || value === undefined || Number.isNaN(Number(value))) {
     return "—";
   }
+
   return Number(value).toFixed(digits);
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function escapeAttr(value) {
+  return escapeHtml(value);
 }
 
 // ---------------------------------------------------------------------
@@ -32,35 +46,170 @@ const SELECTED_TRACE_INDEX = 2;
 // ---------------------------------------------------------------------
 // DOM elements
 // ---------------------------------------------------------------------
-const refAudio = document.getElementById("reference-audio");
-const emuAudio = document.getElementById("emulation-audio");
 const titleEl = document.getElementById("example-title");
 const metadataEl = document.getElementById("metadata");
-const loopToggle = document.getElementById("loop-toggle");
+const trackswitchContainer = document.getElementById("trackswitch-player");
 
-document.getElementById("play-reference").addEventListener("click", () => {
-  playFromStart(refAudio);
-});
 
-document.getElementById("play-emulation").addEventListener("click", () => {
-  playFromStart(emuAudio);
-});
+// ---------------------------------------------------------------------
+// TrackSwitch player
+// ---------------------------------------------------------------------
+function waitForAudioMetadata(audioEl) {
+  return new Promise(resolve => {
+    if (
+      audioEl.readyState >= 1 &&
+      Number.isFinite(audioEl.duration) &&
+      audioEl.duration > 0
+    ) {
+      resolve();
+      return;
+    }
 
-loopToggle.addEventListener("change", () => {
-  refAudio.loop = loopToggle.checked;
-  emuAudio.loop = loopToggle.checked;
-});
+    const cleanup = () => {
+      audioEl.removeEventListener("loadedmetadata", onLoadedMetadata);
+      audioEl.removeEventListener("canplay", onLoadedMetadata);
+      audioEl.removeEventListener("error", onError);
+    };
 
-function playFromStart(audioEl) {
-  refAudio.pause();
-  emuAudio.pause();
+    const onLoadedMetadata = () => {
+      cleanup();
+      resolve();
+    };
 
-  refAudio.currentTime = 0;
-  emuAudio.currentTime = 0;
+    const onError = () => {
+      cleanup();
+      console.warn("Audio failed to load:", audioEl.currentSrc || audioEl.src, audioEl.error);
+      resolve();
+    };
 
-  audioEl.play();
+    audioEl.addEventListener("loadedmetadata", onLoadedMetadata, { once: true });
+    audioEl.addEventListener("canplay", onLoadedMetadata, { once: true });
+    audioEl.addEventListener("error", onError, { once: true });
+
+    audioEl.load();
+
+    setTimeout(() => {
+      cleanup();
+      resolve();
+    }, 3000);
+  });
 }
 
+async function initialiseTrackSwitch(widgetEl, fallbackHtml) {
+  if (!window.jQuery) {
+    throw new Error("jQuery has not loaded. TrackSwitch requires jQuery.");
+  }
+
+  const $ = window.jQuery;
+  const $widget = $(widgetEl);
+
+  if (typeof $widget.trackSwitch !== "function") {
+    const availablePlugins = Object.keys($.fn)
+      .filter(k => k.toLowerCase().includes("track"))
+      .join(", ");
+
+    throw new Error(
+      "TrackSwitch plugin was not found as $.fn.trackSwitch. " +
+      `Available track-related plugins: ${availablePlugins || "none"}`
+    );
+  }
+
+  try {
+    const audioEls = Array.from(widgetEl.querySelectorAll("audio"));
+
+    await Promise.all(audioEls.map(waitForAudioMetadata));
+
+    console.log(
+      "Audio metadata before TrackSwitch:",
+      audioEls.map(audio => ({
+        title: audio.getAttribute("title"),
+        src: audio.currentSrc || audio.src,
+        duration: audio.duration,
+        readyState: audio.readyState,
+        error: audio.error
+      }))
+    );
+
+    $widget.trackSwitch();
+
+    console.log("TrackSwitch initialised.");
+
+    setTimeout(() => {
+      console.log("TrackSwitch widget classes:", widgetEl.className);
+    }, 500);
+  } catch (error) {
+    console.warn("TrackSwitch initialisation failed:", error);
+    trackswitchContainer.innerHTML = fallbackHtml;
+  }
+}
+
+function mountTrackSwitch(example) {
+  const refUrl = escapeAttr(example.reference_audio);
+  const emuUrl = escapeAttr(example.emulation_audio);
+
+  const fallbackHtml = `
+    <p class="error">
+      TrackSwitch could not be initialised. Showing separate fallback players.
+    </p>
+
+    <h4>Reference</h4>
+    <audio controls preload="none" src="${refUrl}"></audio>
+
+    <h4>Emulation</h4>
+    <audio controls preload="none" src="${emuUrl}"></audio>
+  `;
+
+  /*
+    TrackSwitch documented structure:
+    one .trackSwitch container with one <audio> element per track.
+
+    Important: each <audio> contains a <source> element.
+    Some TrackSwitch versions inspect child <source> elements rather than
+    the src attribute on the <audio> itself.
+  */
+  trackswitchContainer.innerHTML = `
+    <div
+      id="trackswitch-widget"
+      class="trackSwitch"
+    >
+      <audio
+        title="Reference"
+        data-name="Reference"
+        data-label="Reference"
+        preload="auto"
+      >
+        <source
+          src="${refUrl}"
+          type="audio/wav"
+        >
+      </audio>
+
+      <audio
+        title="Emulation"
+        data-name="Emulation"
+        data-label="Emulation"
+        preload="auto"
+      >
+        <source
+          src="${emuUrl}"
+          type="audio/wav"
+        >
+      </audio>
+    </div>
+  `;
+
+  const widgetEl = document.getElementById("trackswitch-widget");
+
+  requestAnimationFrame(() => {
+    initialiseTrackSwitch(widgetEl, fallbackHtml);
+  });
+}
+
+
+
+// ---------------------------------------------------------------------
+// Example selection and plot highlighting
+// ---------------------------------------------------------------------
 function highlightExample(example) {
   if (!plotInitialized) {
     return;
@@ -81,22 +230,21 @@ function highlightExample(example) {
 function selectExample(example) {
   titleEl.textContent = example.label ?? example.id;
 
-  refAudio.src = example.reference_audio;
-  emuAudio.src = example.emulation_audio;
+  mountTrackSwitch(example);
 
   metadataEl.innerHTML = `
     <dl>
       <dt>Example</dt>
-      <dd>${example.id}</dd>
+      <dd>${escapeHtml(example.id)}</dd>
 
       <dt>Model</dt>
-      <dd>${example.Model ?? "—"}</dd>
+      <dd>${escapeHtml(example.Model ?? "—")}</dd>
 
       <dt>Folder</dt>
-      <dd>${example["Folder Name"] ?? "—"}</dd>
+      <dd>${escapeHtml(example["Folder Name"] ?? "—")}</dd>
 
       <dt>Clip ID</dt>
-      <dd>${example.clip_id ?? "—"}</dd>
+      <dd>${escapeHtml(example.clip_id ?? "—")}</dd>
 
       <dt>MFCC L1</dt>
       <dd>${fmt(example.mfcc_l1, 4)}</dd>
@@ -120,6 +268,7 @@ async function main() {
     if (!response.ok) {
       throw new Error(`Could not load examples.json: ${response.status}`);
     }
+
     return response.json();
   });
 
@@ -166,7 +315,7 @@ async function main() {
     mode: "lines",
     name: "Piecewise-linear fit",
     line: {
-      color: "#222",
+      color: "#222222",
       width: 3
     },
     hovertemplate:
@@ -256,7 +405,7 @@ async function main() {
         y0: 0,
         y1: 100,
         line: {
-          color: "#999",
+          color: "#999999",
           width: 1.5,
           dash: "dot"
         }
@@ -285,7 +434,7 @@ async function main() {
         yanchor: "bottom",
         font: {
           size: 12,
-          color: "#666"
+          color: "#666666"
         }
       }
     ]
@@ -315,7 +464,7 @@ async function main() {
       return;
     }
 
-    // If the fitted line is clicked instead of a marker, select the nearest example.
+    // If the fitted line is clicked instead of a marker, select nearest example.
     const clickedX = point.x;
 
     const nearest = processed.reduce((best, current) => {
@@ -336,8 +485,8 @@ main().catch(error => {
 
   document.getElementById("plot").innerHTML = `
     <p class="error">
-      Could not load the demo. Check that <code>data/examples.json</code> exists
-      and that all audio paths are correct.
+      Could not load the demo. Check that <code>data/examples.json</code> exists,
+      that jQuery and TrackSwitch are loaded, and that all audio paths are correct.
     </p>
   `;
 });
