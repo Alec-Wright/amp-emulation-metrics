@@ -1,9 +1,10 @@
 // ---------------------------------------------------------------------
-// Fitted piecewise-linear model parameters
+// Fitted piecewise-linear model parameters: the updated parameters,
+// ampsim.score.PARAMS (docs_src/DemoMaker.ipynb checks they match)
 // ---------------------------------------------------------------------
 const MODEL = {
-  m: -69.4,
-  d0: 0.464
+  m: -70.89025506539801,
+  d0: 0.4536873755234269
 };
 
 function predictedMushraFromLogMfcc(x) {

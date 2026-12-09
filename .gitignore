@@ -9,3 +9,15 @@ audiolabs-trackswitch.js-*/
 docs_old*/
 demo_page_assets/
 output.png
+
+# packaging
+*.egg-info/
+build/
+
+# re-extracted embeddings (large; regenerate with metrics/extract_embeddings.py)
+deep_emb_indepnorm/
+reanalysis/out/deep_emb_indepnorm/
+
+# Claude Code working files
+CLAUDE.md
+PLAN.md

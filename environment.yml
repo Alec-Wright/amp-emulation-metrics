@@ -1,17 +1,28 @@
+# Complete environment for the whole repository (ampsim, metrics/, listening_test/construction/, reanalysis/,
+# notebooks). ampsim alone needs only `pip install -e .` (see pyproject.toml).
 name: MetricEvalRelease
 channels:
   - conda-forge
 dependencies:
   - python=3.11
   - numpy
+  - scipy
   - pandas
-  - librosa
+  - scikit-learn          # cross-validation in ampsim.fit / reanalysis
+  - librosa>=0.10         # results produced with 0.10.2.post1
+  - pysoundfile
   - tqdm
+  - matplotlib            # listening_test/construction/sample_clips.py
+  - pyyaml                # listening_test/construction/web_mushra_maker.py
+  - ipykernel             # example_usage.ipynb, docs_src/DemoMaker.ipynb
   - pip
   - torch
   - pip:
+    - pyloudnorm
     - frechet_audio_distance==0.3.1
     - auraloss
-    - pyloudnorm
     - mir_eval
-    - kymatio
+    - pwlf                # only to reproduce the published (pwlf) fit in reanalysis/step1_reproduce.py
+    # optional, JTFS metric (metrics/extras/JTFSLoss.py, disabled by default): TimeFrequencyScattering is not in a
+    # kymatio release (0.3.0); this is the development commit it was run with (0.4.0.dev0)
+    # - git+https://github.com/kymatio/kymatio.git@dcfdf877aaf01caa5e450648d15767e8305f7031

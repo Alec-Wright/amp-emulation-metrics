@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ampsim"
+version = "0.1.0"
+description = "Predict median MUSHRA ratings of guitar-amplifier emulations from MFCC distance to a reference"
+readme = "README.md"
+requires-python = ">=3.10"
+# MFCC values depend on librosa's defaults. The step-3 fixture (tests/data/step3_mfcc_reference.csv) and
+# ampsim.score.PARAMS were generated with librosa 0.10.2.post1 (also soxr 0.3.7, numpy 1.23.4, scipy 1.10.1,
+# pyloudnorm 0.1.1, soundfile 0.12.1); keep the lower bound at that release. Verified with librosa 0.11.0 /
+# soxr 1.2.0 / numpy 2.4: identical for 44.1 kHz input, <=5e-7 relative for resampled input.
+dependencies = [
+    "numpy",
+    "librosa>=0.10.2",
+    "pyloudnorm",
+    "soundfile",
+]
+
+[project.optional-dependencies]
+# ampsim.fit (refitting, cross-validation, coverage)
+fit = ["scipy", "scikit-learn"]
+# running tests/ (also needs fit)
+test = ["pytest", "pandas", "scipy", "scikit-learn"]
+
+[tool.setuptools]
+# The repo root also holds metrics/, listening_test/, reanalysis/, tests/, docs/, ...; only ship ampsim.
+packages = ["ampsim"]
